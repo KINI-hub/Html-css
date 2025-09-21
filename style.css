@@ -1,0 +1,36 @@
+h1{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+menu{
+    margin-left:  20px ;
+    margin-right: 20px;
+    
+    
+
+}
+
+.menu ul{
+    list-style-type: none;
+    background-color: aqua;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    box-shadow: 7px 7px 20px black;
+
+
+}
+.menu a{
+    text-decoration: none;
+    color: black;
+    padding: 15px;
+    text-align: center;
+    display: block;
+}
+.menu a:hover{
+   background-color: rgb(123, 242, 242);
+}
+.menu li{
+    float: left;
+}
+
